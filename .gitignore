@@ -1,0 +1,15 @@
+# Vivado auto-generated junk
+.cache/
+.runs/
+.hw/
+.gen/
+.ip_user_files/
+.sim/
+.sim vivado/
+*.jou
+*.log
+*.str
+*.tcl
+*.xpr
+*.bit
+*.bin
