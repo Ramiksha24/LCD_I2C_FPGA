@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../LCD_I2C_FPGA.srcs/sources_1/new/clk_div.v" \
+"../../../../LCD_I2C_FPGA.srcs/sources_1/new/i2c_master_lcd.v" \
+"../../../../LCD_I2C_FPGA.srcs/sources_1/new/lcd_controller.v" \
+"../../../../LCD_I2C_FPGA.srcs/sources_1/new/lcd_writer.v" \
+"../../../../LCD_I2C_FPGA.srcs/sources_1/new/top.v" \
+"../../../../LCD_I2C_FPGA.srcs/sim_1/new/tb_lcd.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

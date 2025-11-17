@@ -1,0 +1,11 @@
+0.7
+2020.2
+Apr 18 2022
+16:05:34
+D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.sim/sim_1/behav/xsim/glbl.v,1649976174,verilog,,,,glbl,,,,,,,,
+D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sim_1/new/tb_lcd.v,1763107014,verilog,,,,tb_lcd_top,,,,,,,,
+D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sources_1/new/clk_div.v,1763110622,verilog,,D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sources_1/new/i2c_master_lcd.v,,clk_div,,,,,,,,
+D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sources_1/new/i2c_master_lcd.v,1763105151,verilog,,D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sources_1/new/lcd_controller.v,,i2c_master_lcd,,,,,,,,
+D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sources_1/new/lcd_controller.v,1763104707,verilog,,D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sources_1/new/lcd_writer.v,,lcd_controller,,,,,,,,
+D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sources_1/new/lcd_writer.v,1763104748,verilog,,D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sources_1/new/top.v,,lcd_writer,,,,,,,,
+D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sources_1/new/top.v,1763099080,verilog,,D:/Kaynes/LCD_I2C_FPGA/LCD_I2C_FPGA.srcs/sim_1/new/tb_lcd.v,,lcd_top,,,,,,,,
